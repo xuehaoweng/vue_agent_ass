@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+agent-chat/node_modules/
+
+# Build output
+dist/
+agent-chat/dist/
+dist-ssr/
+
+# Logs and local env
+*.log
+*.local
+
+# Local tool state
+.agents/
+.claude/
+.codex
+
+# Archives / generated handoff artifacts
+*.zip
+
+# OS / editor files
+.DS_Store
+.idea/
+*.sw?
